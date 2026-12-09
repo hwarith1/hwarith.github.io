@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -99,98 +98,6 @@
       text-transform: uppercase;
       letter-spacing: 2.5px;
     }
-    /* ---- Dissertation Card ---- */
-    .dissertation-card {
-      background: var(--wash);
-      border: 1px solid var(--hairline);
-      padding: 40px;
-      margin-bottom: 50px;
-    }
-    .diss-title {
-      font-size: 1.4rem;
-      font-weight: 500;
-      color: var(--ink);
-      margin-bottom: 20px;
-      line-height: 1.4;
-    }
-    .diss-subtitle {
-      font-size: 15px;
-      color: var(--faint);
-      margin-bottom: 25px;
-      font-style: italic;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-    }
-    .diss-abstract-text {
-      font-size: 17px;
-      color: #333333;
-      line-height: 1.85;
-      margin-bottom: 20px;
-    }
-    .diss-abstract-text p {
-      margin-bottom: 18px;
-    }
-    .diss-abstract-text p:last-child {
-      margin-bottom: 0;
-    }
-    /* ---- Data Highlights ---- */
-    .data-highlights {
-      background: #ffffff;
-      border-left: 3px solid var(--accent);
-      padding: 20px 25px;
-      margin: 30px 0;
-    }
-    .data-highlights h4 {
-      font-size: 13px;
-      color: var(--muted);
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      font-weight: 600;
-      margin-bottom: 12px;
-    }
-    .data-highlights ul {
-      list-style: none;
-      padding: 0;
-    }
-    .data-highlights li {
-      font-size: 16px;
-      color: #333333;
-      margin-bottom: 8px;
-      padding-left: 20px;
-      position: relative;
-    }
-    .data-highlights li:before {
-      content: "•";
-      color: var(--accent);
-      font-weight: bold;
-      position: absolute;
-      left: 0;
-    }
-    /* ---- Image Gallery ---- */
-    .image-gallery {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 25px;
-      margin: 40px 0;
-    }
-    .gallery-item {
-      text-align: center;
-    }
-    .gallery-item img {
-      width: 100%;
-      height: 320px;
-      object-fit: contain;
-      border: 1px solid var(--hairline);
-      display: block;
-      background: #fafafa;
-    }
-    .gallery-caption {
-      font-size: 14px;
-      color: var(--faint);
-      margin-top: 10px;
-      line-height: 1.5;
-      font-style: italic;
-    }
     /* ---- Publications ---- */
     .pub-item {
       padding-bottom: 30px;
@@ -259,6 +166,9 @@
     .abstract-content.show {
       display: block;
     }
+    .abstract-content p + p {
+      margin-top: 14px;
+    }
     .job-market-badge {
       display: inline-block;
       font-size: 12px;
@@ -316,7 +226,6 @@
       nav ul { gap: 25px; }
       .main-container { padding: 40px 25px; }
       h1 { font-size: 2.2rem; }
-      .image-gallery { grid-template-columns: 1fr; }
     }
     @media (max-width: 480px) {
       .header-container { padding: 0 20px; }
@@ -324,8 +233,6 @@
       .main-container { padding: 30px 20px; }
       h1 { font-size: 1.9rem; }
       .site-title { font-size: 1.2rem; }
-      .image-gallery { grid-template-columns: 1fr; }
-      .dissertation-card { padding: 25px; }
     }
   </style>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -355,54 +262,6 @@
       My research examines political development, state capacity, and identity formation in postcolonial contexts, with regional emphasis on the Middle East and North Africa. I investigate how autocratic states strategically allocate public goods—particularly education—to manage opposition and engineer political cleavages that persist across generations.
     </p>
 
-    <!-- ---- DISSERTATION ---- -->
-    <section class="section">
-      <h2>Dissertation</h2>
-
-      <div class="dissertation-card">
-        <h3 class="diss-title">Civic Licensing: Education, Autocracy, and Political Identity in Postcolonial States</h3>
-        <div class="diss-subtitle">Doctoral dissertation</div>
-
-        <div class="diss-abstract-text">
-          <p>This dissertation tests the proposition that postcolonial governments in the Middle East and North Africa (MENA) and in Africa and Asia more broadly unevenly supplied secondary schooling to facilitate autocratic governance. Such regimes concentrated human capital, upward mobility, and social status in pro-regime and neutral areas. Conversely, autocracies withheld schools from historically oppositional areas, relatively undersupplying districts with histories of political rebellion against the incumbent regime.</p>
-
-          <p>I introduce and empirically investigate the process of <strong>'civic licensing'</strong>, a macro-level theory connecting anti-regime threats at independence to the allocation of secondary schools under autocracy and downstream political cleavages thereafter. Civic licenses are state-distributed credentials that serve as a prerequisite for access to a meritocratic stratum with associated club benefits and status identity. In postcolonial states, I posit that secondary education functioned as a civic license, as government policy guaranteed employment to college graduates. The politicized provision of secondary education under postcolonial autocracy leaves behind spatially divergent status differentials, political identities, and a political cleavage structure across provisioned and punished zones.</p>
-
-          <p>I reveal a robust negative association between anti-regime threat at independence and educational provision thereafter. Testing individual-level implications, I show that educational provision patterns at independence drive variation in attitudes, electoral behavior, and protest participation in the postcolonial Maghreb. The study highlights scarce education supplied at independence as an understudied driver of political identity and status formation in postcolonial states.</p>
-        </div>
-
-        <div class="data-highlights">
-          <h4>Empirical Scope</h4>
-          <ul>
-            <li>6,047 geolocated schools in Tunisia (1880–2024)</li>
-            <li>1,143 nationalist contentious events in Tunisia (1950–1956)</li>
-            <li>1,165 nationalist contentious events in Morocco (1950–1956)</li>
-            <li>Nationally representative survey data from Tunisia (N = 1,004)</li>
-            <li>Comparative evidence from Senegal, Cameroon, and other MENA regimes</li>
-          </ul>
-        </div>
-
-        <div class="image-gallery">
-          <div class="gallery-item">
-            <img src="Theory.jpg" alt="Theoretical framework">
-            <div class="gallery-caption">Theoretical framework: Civic licensing mechanism and downstream implications</div>
-          </div>
-          <div class="gallery-item">
-            <img src="BourguibaHS.jpg" alt="Anti-regime rebellion zones">
-            <div class="gallery-caption">Anti-regime rebellion zones in Tunisia, 1950–1956</div>
-          </div>
-          <div class="gallery-item">
-            <img src="BourguibaSecondary.jpg" alt="Secondary school distribution">
-            <div class="gallery-caption">Tunisia secondary school distribution by region</div>
-          </div>
-          <div class="gallery-item">
-            <img src="SubjectiveSocialStatus.jpg" alt="Effects on subjective social status">
-            <div class="gallery-caption">Effects of education and underprovision on subjective social status</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- ---- PUBLICATIONS ---- -->
     <section class="section">
       <h2>Publications</h2>
@@ -421,6 +280,24 @@
       </div>
     </section>
 
+    <!-- ---- UNDER REVIEW ---- -->
+    <section class="section">
+      <h2>Under Review</h2>
+
+      <div class="pub-item">
+        <div class="pub-title">
+          The Spatial Anatomy of Control: Religious Infrastructure and Political Competition in Authoritarian Regimes
+          <span class="abstract-toggle" onclick="toggleAbstract('abstract-mosque')">abstract</span>
+        </div>
+        <div class="pub-details">Gordon Arsenoff, Amaney Jamal, Elizabeth Nugent, Hüseyin E. Ceyhun, and Hani Abdel-Warith • Under review
+          <a href="Spatial_Anatomy_of_Control.pdf" target="_blank" rel="noopener" class="doi-link">manuscript</a>
+        </div>
+        <div id="abstract-mosque" class="abstract-content">
+          Authoritarian regimes control political activity and the civic space in which it occurs. We examine how regimes strategically shape the supply and spatial distribution of mosques, which act as consequential sites of political mobilization in the Middle East. We analyze an original dataset of more than 250,000 geolocated mosques across 14 Muslim-majority countries, documenting cross-national and sub-national variations in the relationship between population and mosque counts. This suggests demand-based explanations are insufficient to explain the distribution. We then examine regime-controlled mosque construction in Egypt and Turkey, governed by authoritarian regimes with contrasting relationships to Islamists. In both countries, regimes have disproportionately constructed mosques in areas of Islamist electoral strength. Qualitative analyses reveal the similar outcomes result from different underlying mechanisms: Turkey’s Islamist regime rewards its supporters, while Egypt’s anti-Islamist regime competes with religious opposition. The findings demonstrate how autocrats construct order by strategically controlling civic space.
+        </div>
+      </div>
+    </section>
+
     <!-- ---- WORKING PAPERS ---- -->
     <section class="section">
       <h2>Working Papers</h2>
@@ -433,16 +310,44 @@
         <div id="abstract-civic" class="abstract-content">
           How do political cleavages form in postcolonial autocracies? I argue that after independence, nondemocratic governments in Africa and Asia leveraged scarce secondary school provision as a tool facilitating regime survival and social control. In these states, leaders widely established secondary education as a prerequisite for political participation; selectively supplied schooling became the gateway to access employment within the government administration, to a politically manufactured meritocracy, and to upward mobility more generally. Governments formed territorialized threat perceptions, modally in places with a history of opposition mobilization, and withheld schools from these zones. I call this macro-level strategy of uneven reward and punishment, 'civic licensing'. Using rich evidence from Tunisia, I empirically substantiate this argument with spatially disaggregated datasets of nationalist contentious events (N=1,143, 1950-1956) and school construction records since 1880. I show that Youssefist regions became enduring sites of political entrepreneurship and mobilization, explaining patterns of cleavage-formation and mass mobilization in the postcolonial era.
         </div>
+
+      <div class="pub-item">
+        <div class="pub-title">
+          Abandoning Worldmaking’s Call: Ideological Shift Without Coalitional Change in Nasser’s Egypt
+          <span class="abstract-toggle" onclick="toggleAbstract('abstract-nasser')">abstract</span>
+        </div>
+        <div id="abstract-nasser" class="abstract-content">
+          Why did postcolonial regimes abandon the mobilizing ‘worldmaking’ ideals that had brought them to power after independence? This article argues that regimes that implemented policy advancing these ideals learned lessons about implementation feasibility and prospective allies that led them to update their views and abandon these ideals. This argument is tested in the context of Gamal Abdel Nasser’s Egypt, a key worldmaking regime whose foreign policy was broadly influential across the Middle East and in postcolonial Africa and Asia more broadly. There, the article shows that Egypt’s policy-making, and indeed the supply of state-sanctioned ideas changed after the nation’s unification with Syria, the United Arab Republic (UAR, 1958-1961). To substantiate these claims, the article examines a corpus of speeches made during the presidency of Gamal Abdel Nasser (N=1,289 speeches, and more than 2,000,000 words) using text-as-data methods and qualitative analysis. The main corpus is complemented by supplementary corpora of digitized contemporaneous Arabic periodicals (totaling more than 50,000,000 words), as well as the Arabic-language titles published between 1952 and 1970 held by the HathiTrust digital library (N=14,892 Titles). Analysis reveals that after the UAR experience, Nasser increased his rhetorical emphasis on domestic politics by 85%. Conversely, the union’s collapse was complemented by a decreased emphasis on the values of high worldmaking.
+        </div>
       </div>
 
       <div class="pub-item">
         <div class="pub-title">
-          Anatomy of Religious Infrastructure in Authoritarian Regimes
-          <span class="abstract-toggle" onclick="toggleAbstract('abstract-mosque')">abstract</span>
+          Some Deputies are More Equal than Others: Heterogeneous Electoral Risk in Egypt’s Legislature (2015-2025)
+          <span class="abstract-toggle" onclick="toggleAbstract('abstract-parliament')">abstract</span>
         </div>
-        <div class="pub-details">Gordon Arsenoff, Amaney Jamal, Elizabeth Nugent, Hüseyin E. Ceyhun, and Hani Abdel-Warith</div>
-        <div id="abstract-mosque" class="abstract-content">
-          A robust literature in political science suggests that places of worship can serve as sites of opposition mobilization in authoritarian states. At the same time, regimes have the repressive advantage over opposition, and can respond to this potential challenge by regulating places of worship. We build on the implications of this important, largely case-based scholarship and conduct systematic empirical tests in pursuit of evidence of regime control of places of worship in authoritarian regimes. Specifically, we examine the geographic location of mosques and how these placements might serve regime interests. We first examine the correlates over 250,000 mosque geolocations from 13 Middle Eastern countries and demonstrate that "supply and demand" (i.e., population-based) explanations do not account for the placement of mosques. We then analyze fine-grained records of mosque construction under the incumbent regimes in Turkey and Egypt. The regimes have different relationships to religion; the Turkish regime legitimizes itself through an affiliation with religion, while Egypt's more secular regime is severely threatened by its Islamist opposition. We find that Turkey's regime builds new mosques to bolster its electoral advantages by rewarding stronghold areas, suggesting it seeks to win additional support with this construction, while the Egyptian regime builds new mosques in historically Islamist regions in order to crowd out its oppositional rivals. Our results suggest that the spatial geography of religious infrastructure is a meaningful indicator of regime strategies of political control and reveals this logic in otherwise hard-to-access regimes.
+        <div class="pub-details">Hani Abdel-Warith and Ahmed Ezzeldin Mohamed</div>
+        <div id="abstract-parliament" class="abstract-content">
+          What are the functions of a legislature in a consolidated autocracy? The existing literature has framed parliaments in authoritarian regimes as a meaningful mechanism of constraint (Svolik 2012; Meng 2020), a means to facilitate a level of representation within bounds (Truex 2016), and as a forum allowing for deliberation or inter-elite bargaining (Schuler 2021; Lü, Liu &amp; Li 2020). This article draws on novel evidence from Egypt’s legislature from 2015 to 2025 and argues that dictators may unevenly distribute electoral risk to members of parliament within a legislature to organize the vast set of sanctioned politicians. Like other autocracies around the world, the Egyptian legislature combines various rules for legislator selection, using a hybrid system that allocates some representatives through uncontested elections and closed-list elections, while electing others through semi-competitive balloting in districts where prospective legislators run as individual candidates (some with the regime’s endorsement and others as sanctioned opposition members). We combine election data from the 2015, 2020, and 2025 parliamentary elections, comprehensive data on the full set of (N=3,961) non-list candidates in the 2020 campaign, and data on all (N=700) committee leadership positions since 2020. Closed-list deputies are far more likely to hold committee leadership, and deputies elevated to these posts are several times more likely to be shielded from electoral risk in the next election. Exposing candidates unevenly to electoral risk thus allows the regime to balance the selection of loyalists, thin descriptive representation, and turnover through bounded competition.
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- ---- DISSERTATION ---- -->
+    <section class="section">
+      <h2>Dissertation</h2>
+
+      <div class="pub-item">
+        <div class="pub-title">
+          Civic Licensing: Education, Autocracy, and Political Identity in Postcolonial States
+          <span class="abstract-toggle" onclick="toggleAbstract('abstract-diss')">abstract</span>
+        </div>
+        <div class="pub-details">Ph.D. dissertation, Department of Politics, Princeton University, 2026</div>
+        <div id="abstract-diss" class="abstract-content">
+          <p>This dissertation tests the proposition that postcolonial governments in the Middle East and North Africa (MENA) and in Africa and Asia more broadly unevenly supplied secondary schooling to facilitate autocratic governance. Such regimes concentrated human capital, upward mobility, and social status in pro-regime and neutral areas. Conversely, autocracies withheld schools from historically oppositional areas, relatively undersupplying districts with histories of political rebellion against the incumbent regime.</p>
+          <p>I introduce and empirically investigate the process of <strong>'civic licensing'</strong>, a macro-level theory connecting anti-regime threats at independence to the allocation of secondary schools under autocracy and downstream political cleavages thereafter. Civic licenses are state-distributed credentials that serve as a prerequisite for access to a meritocratic stratum with associated club benefits and status identity. In postcolonial states, I posit that secondary education functioned as a civic license, as government policy guaranteed employment to college graduates. The politicized provision of secondary education under postcolonial autocracy leaves behind spatially divergent status differentials, political identities, and a political cleavage structure across provisioned and punished zones.</p>
+          <p>I reveal a robust negative association between anti-regime threat at independence and educational provision thereafter. Testing individual-level implications, I show that educational provision patterns at independence drive variation in attitudes, electoral behavior, and protest participation in the postcolonial Maghreb. The study highlights scarce education supplied at independence as an understudied driver of political identity and status formation in postcolonial states.</p>
         </div>
       </div>
     </section>
@@ -453,10 +358,10 @@
 
       <ul class="works-list">
         <li>Military Recruitment and Subsequent Mobilization: Evidence from Algeria and the Raj (With Shourya Sen)</li>
-        <li>Ideology and Shifts in State Territory: The Case of High Nasserism and the United Arab Republic</li>
-        <li>Internationalization and Contentious Politics: Late Colonial Mobilization and International Diplomacy</li>
+        <li>What States Teach: School Textbooks and the Making of Citizens (With Kristin Michelitch, Alberto Simpser, Violeta Haas, Ahmed Ezzeldin Mohamed, Kevin Grieco, and Giacomo Lemoli)</li>
       </ul>
     </section>
+
   </main>
 
   <footer>
